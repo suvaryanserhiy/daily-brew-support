@@ -82,3 +82,13 @@ details > div p:last-child { margin-bottom: 0; }
 footer.site { border-top: 1px solid var(--hairline); padding: 28px 0 40px; font-size: 14px; color: var(--ink-soft); }
 footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
 footer.site a { color: var(--ink-soft); }
+
+[hidden] { display: none !important; }
+.lang { display: flex; gap: 2px; padding-left: 14px; border-left: 1px solid var(--hairline); }
+.lang a { padding: 2px 5px; border-radius: 6px; font-size: 13px; font-weight: 600; letter-spacing: .04em; }
+.lang a[aria-current="true"] { background: var(--stone); color: var(--ink); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+@media (max-width: 420px) {
+  header.site .wrap { height: auto; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; }
+  nav.site { gap: 14px; }
+}
