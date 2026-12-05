@@ -1,7 +1,7 @@
 /* Daily Brew site. Colors match the app's Theme.swift (light and dark). */
 :root {
   --paper: #F7F4EF; --stone: #ECE8E1; --ink: #26211D; --ink-soft: #625B55;
-  --earth: #75573F; --moss: #5E6A4A; --on-moss: #F7F4EF; --hairline: rgba(38, 33, 29, .12);
+  --earth: #75573F; --on-earth: #F7F4EF; --moss: #5E6A4A; --on-moss: #F7F4EF; --hairline: rgba(38, 33, 29, .12);
   --serif: ui-serif, "New York", Georgia, "Times New Roman", serif;
   --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   color-scheme: light dark;
@@ -9,7 +9,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --paper: #1C1916; --stone: #2C2824; --ink: #F2EDE6; --ink-soft: #BBB2A8;
-    --earth: #CCA581; --moss: #A9BA8A; --on-moss: #1C1916; --hairline: rgba(242, 237, 230, .12);
+    --earth: #CCA581; --on-earth: #1C1916; --moss: #A9BA8A; --on-moss: #1C1916; --hairline: rgba(242, 237, 230, .12);
   }
 }
 * { box-sizing: border-box; }
@@ -25,6 +25,7 @@ a:hover { text-decoration-thickness: 2px; }
 .skip:focus { left: 16px; top: 16px; background: var(--paper); padding: 8px 12px; z-index: 1; }
 
 .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+.wrap.wide, header.site .wrap, footer.site .wrap { max-width: 1140px; }
 
 header.site { border-bottom: 1px solid var(--hairline); }
 header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 68px; }
@@ -57,7 +58,7 @@ li::marker { color: var(--earth); }
 
 .button {
   display: inline-block; padding: 12px 20px; border-radius: 10px;
-  background: var(--moss); color: var(--on-moss); font-weight: 600; text-decoration: none;
+  background: var(--earth); color: var(--on-earth); font-weight: 600; text-decoration: none;
 }
 .button:hover { filter: brightness(1.08); }
 
@@ -113,3 +114,40 @@ footer.site a { color: var(--ink-soft); }
   header.site .wrap { height: auto; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; }
   nav.site { gap: 14px; }
 }
+
+/* Home page */
+main.home { padding: 0; }
+.home h2 { margin: 0 0 12px; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; }
+.shot { display: block; width: 100%; height: auto; border-radius: 9% / 4.2%; box-shadow: 0 30px 60px -30px rgba(38, 33, 29, .45); }
+.hero { display: grid; gap: 48px; align-items: center; padding-top: 56px; padding-bottom: 88px; }
+.hero h1 { font-size: clamp(42px, 7vw, 72px); line-height: 1.04; letter-spacing: -.01em; margin-bottom: 20px; }
+.hero .lead { font-size: clamp(19px, 2vw, 21px); max-width: 32ch; }
+.hero .actions { align-items: center; gap: 12px 20px; margin-top: 32px; }
+.hero .button { padding: 15px 26px; font-size: 17px; }
+.note { font-size: 15px; color: var(--ink-soft); }
+.hero-shots { display: flex; justify-content: center; gap: 20px; }
+.hero-shots .shot { max-width: 250px; flex: 1 1 0; min-width: 0; }
+.hero-shots .shot + .shot { margin-top: 64px; }
+@media (min-width: 900px) { .hero { grid-template-columns: 1fr 1fr; gap: 64px; } }
+.band { background: var(--stone); }
+.home .facts { margin: 0; padding-top: 64px; padding-bottom: 64px; gap: 36px; }
+@media (min-width: 620px) { .home .facts { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 980px) { .home .facts { grid-template-columns: repeat(4, 1fr); } }
+.home .facts li { background: none; padding: 0; display: flex; flex-direction: column; gap: 6px; color: var(--earth); }
+.home .facts .num { font: 400 52px/1 var(--serif); color: var(--earth); }
+.home .facts strong { font: 600 17px/1.4 var(--sans); color: var(--ink); margin: 6px 0 0; }
+.steps-section { padding-top: 104px; padding-bottom: 104px; }
+.steps { list-style: none; padding: 0; margin: 48px 0 0; display: grid; gap: 56px 40px; }
+@media (min-width: 760px) { .steps { grid-template-columns: repeat(3, 1fr); } }
+.steps li { margin: 0; }
+.steps .shot { max-width: 240px; margin-bottom: 28px; }
+.steps .eyebrow { margin-bottom: 6px; }
+.steps h3 { font-size: 24px; margin-bottom: 8px; }
+.steps p:last-child { color: var(--ink-soft); }
+.home .grid { margin-top: 0; padding-bottom: 104px; gap: 20px; }
+.home .card { padding: 36px; }
+.home .card h2 { font-size: 30px; }
+.card.dark { background: var(--ink); color: var(--paper); }
+.card.dark p { color: var(--stone); opacity: .8; }
+.card.dark a { color: #CCA581; font-weight: 600; }
+@media (prefers-color-scheme: dark) { .card.dark { background: var(--stone); color: var(--ink); } .card.dark p { color: var(--ink-soft); opacity: 1; } .card.dark a { color: var(--earth); } }

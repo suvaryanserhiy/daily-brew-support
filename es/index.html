@@ -7,7 +7,7 @@
   <meta name="description" content="Daily Brew es una guía paso a paso para preparar café en el iPhone.">
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/icon.png">
-  <link rel="stylesheet" href="/style.css?v=3">
+  <link rel="stylesheet" href="/style.css?v=4">
   <link rel="alternate" hreflang="en" href="https://dailybrew.app/">
   <link rel="alternate" hreflang="es" href="https://dailybrew.app/es/">
   <link rel="alternate" hreflang="uk" href="https://dailybrew.app/uk/">
@@ -33,28 +33,68 @@
     </div>
   </header>
 
-  <main id="main">
-    <div class="wrap">
-      <p class="eyebrow">Para iPhone</p>
-      <h1>Prepara mejor café en casa</h1>
-      <p class="lead">Elige un método, sigue un paso claro cada vez y nota la diferencia. 13 métodos, 28 bebidas de café, temporizador en la pantalla de bloqueo y un diario de preparaciones que aprende de tu café. Sin cuenta y sin rastreo.</p>
-      <div class="actions" data-app-store hidden>
-        <a class="button">Descargar en el App Store</a>
+  <main id="main" class="home">
+    <section class="hero wrap wide">
+      <div class="hero-text">
+        <p class="eyebrow">Para iPhone</p>
+        <h1>Prepara mejor café en casa</h1>
+        <p class="lead">Elige un método, sigue un paso claro cada vez y nota la diferencia.</p>
+        <div class="actions" data-app-store hidden>
+          <a class="button">Descargar en el App Store</a>
+          <span class="note">Descarga gratis · Sin cuenta</span>
+        </div>
       </div>
+      <div class="hero-shots">
+        <img class="shot" src="/img/es/brew.jpg" width="560" height="1188" fetchpriority="high" alt="Un paso de preparación en Daily Brew: preinfusión, 45 g en la báscula y un temporizador en 0:41">
+        <img class="shot" src="/img/es/home.jpg" width="560" height="1188" alt="La pantalla de inicio de Daily Brew sugiriendo un V60 con hielo">
+      </div>
+    </section>
 
-      <div class="grid">
-        <section class="card">
-          <h3>¿Necesitas ayuda?</h3>
-          <p>Respuestas a preguntas frecuentes y cómo contactarnos.</p>
-          <a class="button" href="/es/support">Obtener soporte</a>
-        </section>
-        <section class="card">
-          <h3>Privacidad</h3>
-          <p>Daily Brew no recopila datos. Todo se queda en tu iPhone.</p>
-          <a href="/es/privacy-policy">Leer la política de privacidad</a>
-        </section>
+    <section class="band">
+      <ul class="facts wrap wide">
+        <li><span class="num">13</span><strong>Métodos de preparación</strong><span>Pour-over, prensa francesa, moka, espresso y más.</span></li>
+        <li><span class="num">28</span><strong>Bebidas de café</strong><span>Del flat white al café con hielo, capa a capa.</span></li>
+        <li><svg aria-hidden="true" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2h4"/></svg><strong>Temporizador en la pantalla de bloqueo</strong><span>Los temporizadores siguen en la pantalla de bloqueo y en la Dynamic Island.</span></li>
+        <li><svg aria-hidden="true" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M9 9h6M9 13h4"/></svg><strong>Un diario que aprende</strong><span>Valora cada taza y recibe un consejo para la siguiente.</span></li>
+      </ul>
+    </section>
+
+    <section class="wrap wide steps-section">
+      <h2>Un paso tranquilo cada vez</h2>
+      <ol class="steps">
+        <li>
+          <img class="shot" src="/img/es/drink.jpg" width="560" height="1188" loading="lazy" alt="La receta del latte con sus capas de espuma, leche y espresso">
+          <p class="eyebrow">1 · Elige</p>
+          <h3>Elige un método o una bebida</h3>
+          <p>Cada receta muestra los gramos, la molienda y el tiempo antes de empezar.</p>
+        </li>
+        <li>
+          <img class="shot" src="/img/es/brew.jpg" width="560" height="1188" loading="lazy" alt="Un paso de preparación con la cantidad de agua y un temporizador en marcha">
+          <p class="eyebrow">2 · Prepara</p>
+          <h3>Sigue un paso cada vez</h3>
+          <p>En el modo manos libres los temporizadores arrancan solos y tus manos siguen en el hervidor.</p>
+        </li>
+        <li>
+          <img class="shot" src="/img/es/diary.jpg" width="560" height="1188" loading="lazy" alt="Mi café: tus preparaciones, granos y estadísticas">
+          <p class="eyebrow">3 · Prueba</p>
+          <h3>Valóralo y prepáralo mejor</h3>
+          <p>¿Demasiado ácido o demasiado amargo? Daily Brew te dice qué cambiar la próxima vez.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="wrap wide grid">
+      <div class="card">
+        <h2>¿Necesitas ayuda?</h2>
+        <p>Respuestas a preguntas frecuentes y cómo contactarnos.</p>
+        <a class="button" href="/es/support">Obtener soporte</a>
       </div>
-    </div>
+      <div class="card dark">
+        <h2>Sin rastreo</h2>
+        <p>Daily Brew no recopila datos. Sin cuenta y sin analíticas: todo se queda en tu iPhone.</p>
+        <a href="/es/privacy-policy">Leer la política de privacidad</a>
+      </div>
+    </section>
   </main>
 
   <footer class="site">

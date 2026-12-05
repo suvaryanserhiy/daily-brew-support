@@ -7,7 +7,7 @@
   <meta name="description" content="Daily Brew is a step-by-step coffee brewing guide for iPhone.">
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/icon.png">
-  <link rel="stylesheet" href="/style.css?v=3">
+  <link rel="stylesheet" href="/style.css?v=4">
   <link rel="alternate" hreflang="en" href="https://dailybrew.app/">
   <link rel="alternate" hreflang="es" href="https://dailybrew.app/es/">
   <link rel="alternate" hreflang="uk" href="https://dailybrew.app/uk/">
@@ -33,28 +33,68 @@
     </div>
   </header>
 
-  <main id="main">
-    <div class="wrap">
-      <p class="eyebrow">For iPhone</p>
-      <h1>Brew better coffee at home</h1>
-      <p class="lead">Pick a method, follow one clear step at a time, and taste the difference. 13 brewing methods, 28 coffee drinks, a Lock Screen timer and a brew diary that learns from your coffee. No account, nothing tracked.</p>
-      <div class="actions" data-app-store hidden>
-        <a class="button">Download on the App Store</a>
+  <main id="main" class="home">
+    <section class="hero wrap wide">
+      <div class="hero-text">
+        <p class="eyebrow">For iPhone</p>
+        <h1>Brew better coffee at home</h1>
+        <p class="lead">Pick a method, follow one clear step at a time, and taste the difference.</p>
+        <div class="actions" data-app-store hidden>
+          <a class="button">Download on the App Store</a>
+          <span class="note">Free to download · No account</span>
+        </div>
       </div>
+      <div class="hero-shots">
+        <img class="shot" src="/img/en/brew.jpg" width="560" height="1188" fetchpriority="high" alt="A brew step in Daily Brew: bloom the coffee, 45 g on the scale, a 0:41 timer">
+        <img class="shot" src="/img/en/home.jpg" width="560" height="1188" alt="Daily Brew's home screen suggesting an iced V60">
+      </div>
+    </section>
 
-      <div class="grid">
-        <section class="card">
-          <h3>Need help?</h3>
-          <p>Answers to common questions, and how to reach us.</p>
-          <a class="button" href="/support">Get support</a>
-        </section>
-        <section class="card">
-          <h3>Privacy</h3>
-          <p>Daily Brew collects no data. Everything stays on your iPhone.</p>
-          <a href="/privacy-policy">Read the privacy policy</a>
-        </section>
+    <section class="band">
+      <ul class="facts wrap wide">
+        <li><span class="num">13</span><strong>Brewing methods</strong><span>Pour-over, French press, moka pot, espresso and more.</span></li>
+        <li><span class="num">28</span><strong>Coffee drinks</strong><span>From a flat white to iced coffee, layer by layer.</span></li>
+        <li><svg aria-hidden="true" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2h4"/></svg><strong>Lock Screen timer</strong><span>Timers keep running on the Lock Screen and in the Dynamic Island.</span></li>
+        <li><svg aria-hidden="true" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M9 9h6M9 13h4"/></svg><strong>A diary that learns</strong><span>Rate each cup and get a tip for the next one.</span></li>
+      </ul>
+    </section>
+
+    <section class="wrap wide steps-section">
+      <h2>One calm step at a time</h2>
+      <ol class="steps">
+        <li>
+          <img class="shot" src="/img/en/drink.jpg" width="560" height="1188" loading="lazy" alt="The latte recipe with its layers of foam, milk and espresso">
+          <p class="eyebrow">1 · Pick</p>
+          <h3>Choose a method or a drink</h3>
+          <p>Each recipe shows the weights, grind and time before you start.</p>
+        </li>
+        <li>
+          <img class="shot" src="/img/en/brew.jpg" width="560" height="1188" loading="lazy" alt="A brew step with a pour target and a running timer">
+          <p class="eyebrow">2 · Brew</p>
+          <h3>Follow one step at a time</h3>
+          <p>In hands-free mode the timers start by themselves, so your hands stay on the kettle.</p>
+        </li>
+        <li>
+          <img class="shot" src="/img/en/diary.jpg" width="560" height="1188" loading="lazy" alt="My Coffee: your saved brews, beans and stats">
+          <p class="eyebrow">3 · Taste</p>
+          <h3>Rate it, and brew it better</h3>
+          <p>Too sour or too bitter? Daily Brew suggests what to change next time.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="wrap wide grid">
+      <div class="card">
+        <h2>Need help?</h2>
+        <p>Answers to common questions, and how to reach us.</p>
+        <a class="button" href="/support">Get support</a>
       </div>
-    </div>
+      <div class="card dark">
+        <h2>Nothing tracked</h2>
+        <p>Daily Brew collects no data. No account, no analytics: everything stays on your iPhone.</p>
+        <a href="/privacy-policy">Read the privacy policy</a>
+      </div>
+    </section>
   </main>
 
   <footer class="site">
