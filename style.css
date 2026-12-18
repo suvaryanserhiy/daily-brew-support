@@ -118,14 +118,14 @@ footer.site a { color: var(--ink-soft); }
 /* Home page */
 main.home { padding: 0; }
 .home h2 { margin: 0 0 12px; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; }
-.shot { display: block; width: 100%; height: auto; border-radius: 9% / 4.2%; box-shadow: 0 30px 60px -30px rgba(38, 33, 29, .45); }
+.shot { display: block; width: 100%; height: auto; border-radius: 9% / 4.2%; box-shadow: 0 0 0 1px var(--hairline), 0 30px 60px -30px rgba(38, 33, 29, .45); }
 .hero { display: grid; gap: 48px; align-items: center; padding-top: 56px; padding-bottom: 88px; }
 .hero h1 { font-size: clamp(42px, 7vw, 72px); line-height: 1.04; letter-spacing: -.01em; margin-bottom: 20px; }
 .hero .lead { font-size: clamp(19px, 2vw, 21px); max-width: 32ch; }
 .hero .actions { align-items: center; gap: 12px 20px; margin-top: 32px; }
 .hero .button { padding: 15px 26px; font-size: 17px; }
 .note { font-size: 15px; color: var(--ink-soft); }
-.hero-shots { display: flex; justify-content: center; gap: 20px; }
+.hero-shots { display: flex; align-items: flex-start; justify-content: center; gap: 20px; }
 .hero-shots .shot { max-width: 250px; flex: 1 1 0; min-width: 0; }
 .hero-shots .shot + .shot { margin-top: 64px; }
 @media (min-width: 900px) { .hero { grid-template-columns: 1fr 1fr; gap: 64px; } }
