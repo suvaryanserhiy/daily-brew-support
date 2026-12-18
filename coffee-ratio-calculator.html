@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee ratio calculator · Daily Brew</title>
+  <meta name="description" content="Enter your coffee or your water, and get the other one.">
+  <link rel="icon" href="/icon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icon.png?v=2">
+  <link rel="stylesheet" href="/style.css?v=7">
+  <link rel="canonical" href="https://dailybrew.app/coffee-ratio-calculator">
+  <link rel="alternate" hreflang="en" href="https://dailybrew.app/coffee-ratio-calculator">
+  <link rel="alternate" hreflang="es" href="https://dailybrew.app/es/coffee-ratio-calculator">
+  <link rel="alternate" hreflang="uk" href="https://dailybrew.app/uk/coffee-ratio-calculator">
+  <link rel="alternate" hreflang="x-default" href="https://dailybrew.app/coffee-ratio-calculator">
+  <meta name="apple-itunes-app" content="app-id=6840952686">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Daily Brew">
+  <meta property="og:url" content="https://dailybrew.app/coffee-ratio-calculator">
+  <meta property="og:title" content="Coffee ratio calculator">
+  <meta property="og:description" content="Enter your coffee or your water, and get the other one.">
+  <meta property="og:image" content="https://dailybrew.app/img/en/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/icon.svg?v=2" alt="">Daily Brew</a>
+      <nav class="site" aria-label="Main">
+        <a href="/guides/">Guides</a>
+        <a href="/support">Support</a>
+        <details class="lang">
+          <summary aria-label="Language: English"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></summary>
+          <ul>
+            <li><a href="/coffee-ratio-calculator" lang="en" hreflang="en" aria-current="true">English</a></li>
+            <li><a href="/es/coffee-ratio-calculator" lang="es" hreflang="es">Español</a></li>
+            <li><a href="/uk/coffee-ratio-calculator" lang="uk" hreflang="uk">Українська</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <h1>Coffee ratio calculator</h1>
+      <p class="lead">Enter your coffee or your water, and get the other one.</p>
+      <form class="card calc" id="ratio-form">
+        <label>Coffee, g<input id="coffee" type="number" inputmode="decimal" min="0" step="any" value="20"></label>
+        <label>Ratio, 1:<input id="ratio" type="number" inputmode="decimal" min="1" step="any" value="16"></label>
+        <label>Water, g<input id="water" type="number" inputmode="decimal" min="0" step="any" value="320"></label>
+        <p>Change any number and the rest follows.</p>
+      </form>
+      <h2 id="presets">Common starting points</h2>
+      <div class="presets" role="group" aria-labelledby="presets">
+        <button type="button" data-ratio="2">Espresso 1:2</button>
+        <button type="button" data-ratio="10">Cold brew 1:10</button>
+        <button type="button" data-ratio="15">French press 1:15</button>
+        <button type="button" data-ratio="16">Pour-over 1:16</button>
+      </div>
+      <p class="meta">Espresso is measured as coffee to drink in the cup; the others as coffee to brewing water.</p>
+      <h2>Coffee brewing guides</h2>
+      <ul class="guide-list">
+        <li><a href="/guides/v60"><img src="/img/guides/v60.svg" width="56" height="56" alt="">V60</a></li>
+        <li><a href="/guides/french-press"><img src="/img/guides/french-press.svg" width="56" height="56" alt="">French Press</a></li>
+        <li><a href="/guides/moka-pot"><img src="/img/guides/moka-pot.svg" width="56" height="56" alt="">Moka Pot</a></li>
+        <li><a href="/guides/cold-brew"><img src="/img/guides/cold-brew.svg" width="56" height="56" alt="">Cold Brew</a></li>
+        <li><a href="/guides/espresso"><img src="/img/guides/espresso.svg" width="56" height="56" alt="">Espresso</a></li>
+      </ul>
+      <script src="/ratio.js?v=1" defer></script>
+    </div>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>© 2026 Serhiy Suvaryan</span>
+      <span><a href="/support">Support</a> · <a href="/privacy-policy">Privacy policy</a></span>
+    </div>
+  </footer>
+  <script src="/app.js?v=4"></script>
+</body>
+</html>
